@@ -1,0 +1,14 @@
+# Screenshots / reference images — not needed for the live site
+*.png
+*.jpg
+*.jpeg
+
+# Duplicate font files (only the clean names are used in index.html)
+*\ 2.otf
+*\ 3.otf
+*Italic*.otf
+
+# Misc
+*.docx
+*.pdf
+.DS_Store
